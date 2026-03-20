@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nokia Snake Deluxe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone">
+    <div class="top-bar">SNAKE GAME</div>
+
+    <div class="menu-panel">
+      <div class="option-group">
+        <label for="speedSelect">Speed</label>
+        <select id="speedSelect">
+          <option value="170">Slow</option>
+          <option value="120" selected>Medium</option>
+          <option value="80">Fast</option>
+        </select>
+      </div>
+
+      <div class="option-group">
+        <label for="colorSelect">Snake Color</label>
+        <select id="colorSelect">
+          <option value="classic" selected>Classic</option>
+          <option value="blue">Blue</option>
+          <option value="purple">Purple</option>
+          <option value="red">Red</option>
+        </select>
+      </div>
+
+      <div class="option-group">
+        <label for="levelSelect">Level</label>
+        <select id="levelSelect">
+          <option value="1" selected>Level 1</option>
+          <option value="2" disabled>Level 2 (Locked)</option>
+          <option value="3" disabled>Level 3 (Locked)</option>
+          <option value="4" disabled>Level 4 (Locked)</option>
+          <option value="5" disabled>Level 5 (Locked)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="screen-wrapper">
+      <div class="score-board">
+        <span>Score: <span id="score">0</span></span>
+        <span>High: <span id="highScore">0</span></span>
+      </div>
+
+      <div class="status-bar">
+        <span>Current: <span id="currentLevel">1</span></span>
+        <span>Unlocked: <span id="unlockedLevel">1</span></span>
+      </div>
+
+      <canvas id="gameCanvas" width="360" height="360"></canvas>
+
+      <div class="controls-info">
+        <p>Arrow Keys / WASD to move</p>
+        <p>Press Space to Start / Restart</p>
+      </div>
+
+      <div id="gameOver" class="overlay hidden">
+        <h2>GAME OVER</h2>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <p>Press Space to Play Again</p>
+      </div>
+
+      <div id="levelUpMessage" class="overlay small-overlay hidden">
+        <h2>LEVEL UNLOCKED!</h2>
+        <p>You unlocked the next level</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
